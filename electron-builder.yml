@@ -1,0 +1,47 @@
+appId: org.dotmind.app
+productName: DOT MIND
+copyright: Copyright © 2026 DOT MIND
+icon: public/dotmind-logo.svg
+directories:
+  output: release
+files:
+  - dist/**/*
+  - desktop/electron-main.cjs
+  - server.ts
+  - src/server/**/*
+  - src/shared/**/*
+  - package.json
+  - node_modules/**/*
+extraMetadata:
+  main: desktop/electron-main.cjs
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: DOT MIND
+linux:
+  category: Office;Utility;Education;
+  target:
+    - target: AppImage
+      arch:
+        - x64
+    - target: deb
+      arch:
+        - x64
+    - target: rpm
+      arch:
+        - x64
+    - target: pacman
+      arch:
+        - x64
+  maintainer: DOT MIND Maintainers
+  synopsis: Local-first knowledge management and 3D neural memory OS

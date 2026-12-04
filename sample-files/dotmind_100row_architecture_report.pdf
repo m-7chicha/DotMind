@@ -1,0 +1,697 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 12045 >>
+stream
+BT /F2 16 Tf 1 0 0 1 54 742 Tm (DOT MIND - Architecture & 100-Row Telemetry Report) Tj ET
+0.85 w 0.65 0.65 0.65 RG 54 726 m 558 726 l S 0 0 0 RG
+BT /F2 11.5 Tf 1 0 0 1 54 704 Tm (1. Five-Dimensional Cognitive Memory Topology) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 60 687 Tm (DOT MIND maps personal and team knowledge across five distinct memory dimensions:) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 60 673.5 Tm (Semantic \(concepts & research\), Episodic \(timelines & meetings\), Procedural \(tasks\),) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 60 660 Tm (Associative \(insights & people\), and Working \(active decisions & project strategy\).) Tj ET
+BT /F2 11.5 Tf 1 0 0 1 54 638.5 Tm (2. Canonical Local Persistence \(SQLite WAL + FTS5\)) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 60 621.5 Tm (All rich WYSIWYG documents, version snapshots, and typed relationships persist inside) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 60 608 Tm (one portable SQLite database with BM25 FTS5 full-text search and lossless docJson AST.) Tj ET
+BT /F2 11.5 Tf 1 0 0 1 54 586.5 Tm (3. Domain Authority System \(DAS\) & Sandbox Isolation) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 60 569.5 Tm (Every AI invocation and external browser capture runs under human-owned policy rules.) Tj ET
+BT /F1 9.5 Tf 1 0 0 1 60 556 Tm (The table below lists all 100 verification telemetry runs across six cortical regions.) Tj ET
+BT /F2 11.5 Tf 1 0 0 1 54 534.5 Tm (4. Appendix - 100-Row Telemetry Verification Matrix) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 54 517.5 Tm (Run) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 102 517.5 Tm (Region) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 186 517.5 Tm (Operation) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 338 517.5 Tm (Latency) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 410 517.5 Tm (Recall) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 482 517.5 Tm (Status) Tj ET
+0.6 w 0.7 0.7 0.7 RG 54 509.5 m 558 509.5 l S 0 0 0 RG
+BT /F1 8 Tf 1 0 0 1 54 500.5 Tm (#001) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 500.5 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 500.5 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 500.5 Tm (5.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 500.5 Tm (91.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 500.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 487.5 Tm (#002) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 487.5 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 487.5 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 487.5 Tm (6.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 487.5 Tm (92.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 487.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 474.5 Tm (#003) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 474.5 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 474.5 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 474.5 Tm (8.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 474.5 Tm (92.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 474.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 461.5 Tm (#004) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 461.5 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 461.5 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 461.5 Tm (9.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 461.5 Tm (93.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 461.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 448.5 Tm (#005) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 448.5 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 448.5 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 448.5 Tm (11.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 448.5 Tm (94.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 448.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 435.5 Tm (#006) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 435.5 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 435.5 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 435.5 Tm (12.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 435.5 Tm (94.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 435.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 422.5 Tm (#007) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 422.5 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 422.5 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 422.5 Tm (13.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 422.5 Tm (95.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 422.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 409.5 Tm (#008) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 409.5 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 409.5 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 409.5 Tm (15.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 409.5 Tm (95.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 409.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 396.5 Tm (#009) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 396.5 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 396.5 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 396.5 Tm (16.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 396.5 Tm (96.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 396.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 383.5 Tm (#010) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 383.5 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 383.5 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 383.5 Tm (18.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 383.5 Tm (97.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 383.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 370.5 Tm (#011) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 370.5 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 370.5 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 370.5 Tm (19.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 370.5 Tm (97.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 370.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 357.5 Tm (#012) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 357.5 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 357.5 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 357.5 Tm (4.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 357.5 Tm (98.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 357.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 344.5 Tm (#013) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 344.5 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 344.5 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 344.5 Tm (6.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 344.5 Tm (98.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 344.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 331.5 Tm (#014) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 331.5 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 331.5 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 331.5 Tm (7.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 331.5 Tm (99.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 331.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 318.5 Tm (#015) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 318.5 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 318.5 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 318.5 Tm (9.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 318.5 Tm (91.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 318.5 Tm (Flagged) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 305.5 Tm (#016) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 305.5 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 305.5 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 305.5 Tm (10.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 305.5 Tm (92.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 305.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 292.5 Tm (#017) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 292.5 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 292.5 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 292.5 Tm (11.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 292.5 Tm (92.7%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 292.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 279.5 Tm (#018) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 279.5 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 279.5 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 279.5 Tm (13.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 279.5 Tm (93.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 279.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 266.5 Tm (#019) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 266.5 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 266.5 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 266.5 Tm (14.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 266.5 Tm (93.9%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 266.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 253.5 Tm (#020) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 253.5 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 253.5 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 253.5 Tm (16.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 253.5 Tm (94.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 253.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 240.5 Tm (#021) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 240.5 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 240.5 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 240.5 Tm (17.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 240.5 Tm (95.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 240.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 227.5 Tm (#022) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 227.5 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 227.5 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 227.5 Tm (18.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 227.5 Tm (95.7%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 227.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 214.5 Tm (#023) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 214.5 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 214.5 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 214.5 Tm (4.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 214.5 Tm (96.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 214.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 201.5 Tm (#024) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 201.5 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 201.5 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 201.5 Tm (5.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 201.5 Tm (96.9%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 201.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 188.5 Tm (#025) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 188.5 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 188.5 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 188.5 Tm (7.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 188.5 Tm (97.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 188.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 175.5 Tm (#026) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 175.5 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 175.5 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 175.5 Tm (8.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 175.5 Tm (98.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 175.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 162.5 Tm (#027) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 162.5 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 162.5 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 162.5 Tm (9.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 162.5 Tm (98.7%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 162.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 149.5 Tm (#028) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 149.5 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 149.5 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 149.5 Tm (11.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 149.5 Tm (99.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 149.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 136.5 Tm (#029) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 136.5 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 136.5 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 136.5 Tm (12.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 136.5 Tm (91.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 136.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 123.5 Tm (#030) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 123.5 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 123.5 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 123.5 Tm (14.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 123.5 Tm (92.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 123.5 Tm (Flagged) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 110.5 Tm (#031) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 110.5 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 110.5 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 110.5 Tm (15.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 110.5 Tm (92.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 110.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 97.5 Tm (#032) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 97.5 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 97.5 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 97.5 Tm (16.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 97.5 Tm (93.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 97.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 84.5 Tm (#033) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 84.5 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 84.5 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 84.5 Tm (18.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 84.5 Tm (93.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 84.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 71.5 Tm (#034) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 71.5 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 71.5 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 71.5 Tm (19.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 71.5 Tm (94.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 71.5 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 34 Tm (DOT MIND Local Vault PDF Artifact  |  Page 1 of 3) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 14689 >>
+stream
+BT /F2 11 Tf 1 0 0 1 54 742 Tm (4. Appendix - 100-Row Telemetry Verification Matrix \(continued\)) Tj ET
+0.5 w 0.75 0.75 0.75 RG 54 730 m 558 730 l S 0 0 0 RG
+BT /F2 8.5 Tf 1 0 0 1 54 712 Tm (Run) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 102 712 Tm (Region) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 186 712 Tm (Operation) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 338 712 Tm (Latency) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 410 712 Tm (Recall) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 482 712 Tm (Status) Tj ET
+0.6 w 0.7 0.7 0.7 RG 54 704 m 558 704 l S 0 0 0 RG
+BT /F1 8 Tf 1 0 0 1 54 695 Tm (#035) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 695 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 695 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 695 Tm (5.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 695 Tm (95.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 695 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 682 Tm (#036) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 682 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 682 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 682 Tm (6.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 682 Tm (95.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 682 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 669 Tm (#037) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 669 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 669 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 669 Tm (7.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 669 Tm (96.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 669 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 656 Tm (#038) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 656 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 656 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 656 Tm (9.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 656 Tm (96.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 656 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 643 Tm (#039) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 643 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 643 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 643 Tm (10.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 643 Tm (97.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 643 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 630 Tm (#040) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 630 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 630 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 630 Tm (12.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 630 Tm (98.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 630 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 617 Tm (#041) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 617 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 617 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 617 Tm (13.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 617 Tm (98.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 617 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 604 Tm (#042) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 604 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 604 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 604 Tm (14.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 604 Tm (99.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 604 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 591 Tm (#043) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 591 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 591 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 591 Tm (16.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 591 Tm (91.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 591 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 578 Tm (#044) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 578 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 578 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 578 Tm (17.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 578 Tm (91.9%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 578 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 565 Tm (#045) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 565 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 565 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 565 Tm (19.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 565 Tm (92.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 565 Tm (Flagged) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 552 Tm (#046) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 552 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 552 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 552 Tm (4.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 552 Tm (93.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 552 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 539 Tm (#047) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 539 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 539 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 539 Tm (5.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 539 Tm (93.7%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 539 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 526 Tm (#048) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 526 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 526 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 526 Tm (7.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 526 Tm (94.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 526 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 513 Tm (#049) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 513 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 513 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 513 Tm (8.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 513 Tm (94.9%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 513 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 500 Tm (#050) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 500 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 500 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 500 Tm (10.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 500 Tm (95.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 500 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 487 Tm (#051) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 487 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 487 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 487 Tm (11.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 487 Tm (96.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 487 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 474 Tm (#052) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 474 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 474 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 474 Tm (12.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 474 Tm (96.7%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 474 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 461 Tm (#053) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 461 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 461 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 461 Tm (14.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 461 Tm (97.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 461 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 448 Tm (#054) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 448 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 448 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 448 Tm (15.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 448 Tm (97.9%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 448 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 435 Tm (#055) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 435 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 435 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 435 Tm (17.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 435 Tm (98.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 435 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 422 Tm (#056) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 422 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 422 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 422 Tm (18.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 422 Tm (99.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 422 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 409 Tm (#057) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 409 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 409 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 409 Tm (19.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 409 Tm (91.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 409 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 396 Tm (#058) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 396 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 396 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 396 Tm (5.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 396 Tm (91.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 396 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 383 Tm (#059) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 383 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 383 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 383 Tm (6.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 383 Tm (92.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 383 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 370 Tm (#060) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 370 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 370 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 370 Tm (8.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 370 Tm (93.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 370 Tm (Flagged) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 357 Tm (#061) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 357 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 357 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 357 Tm (9.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 357 Tm (93.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 357 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 344 Tm (#062) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 344 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 344 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 344 Tm (10.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 344 Tm (94.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 344 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 331 Tm (#063) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 331 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 331 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 331 Tm (12.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 331 Tm (94.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 331 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 318 Tm (#064) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 318 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 318 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 318 Tm (13.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 318 Tm (95.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 318 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 305 Tm (#065) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 305 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 305 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 305 Tm (15.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 305 Tm (96.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 305 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 292 Tm (#066) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 292 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 292 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 292 Tm (16.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 292 Tm (96.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 292 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 279 Tm (#067) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 279 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 279 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 279 Tm (17.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 279 Tm (97.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 279 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 266 Tm (#068) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 266 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 266 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 266 Tm (19.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 266 Tm (97.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 266 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 253 Tm (#069) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 253 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 253 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 253 Tm (4.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 253 Tm (98.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 253 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 240 Tm (#070) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 240 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 240 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 240 Tm (6.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 240 Tm (99.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 240 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 227 Tm (#071) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 227 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 227 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 227 Tm (7.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 227 Tm (91.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 227 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 214 Tm (#072) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 214 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 214 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 214 Tm (8.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 214 Tm (91.7%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 214 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 201 Tm (#073) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 201 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 201 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 201 Tm (10.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 201 Tm (92.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 201 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 188 Tm (#074) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 188 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 188 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 188 Tm (11.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 188 Tm (92.9%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 188 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 175 Tm (#075) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 175 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 175 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 175 Tm (13.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 175 Tm (93.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 175 Tm (Flagged) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 162 Tm (#076) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 162 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 162 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 162 Tm (14.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 162 Tm (94.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 162 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 149 Tm (#077) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 149 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 149 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 149 Tm (15.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 149 Tm (94.7%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 149 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 136 Tm (#078) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 136 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 136 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 136 Tm (17.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 136 Tm (95.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 136 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 123 Tm (#079) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 123 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 123 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 123 Tm (18.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 123 Tm (95.9%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 123 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 110 Tm (#080) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 110 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 110 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 110 Tm (4.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 110 Tm (96.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 110 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 97 Tm (#081) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 97 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 97 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 97 Tm (5.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 97 Tm (97.1%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 97 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 84 Tm (#082) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 84 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 84 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 84 Tm (6.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 84 Tm (97.7%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 84 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 71 Tm (#083) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 71 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 71 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 71 Tm (8.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 71 Tm (98.3%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 71 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 34 Tm (DOT MIND Local Vault PDF Artifact  |  Page 2 of 3) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 5488 >>
+stream
+BT /F2 11 Tf 1 0 0 1 54 742 Tm (4. Appendix - 100-Row Telemetry Verification Matrix \(continued\)) Tj ET
+0.5 w 0.75 0.75 0.75 RG 54 730 m 558 730 l S 0 0 0 RG
+BT /F2 8.5 Tf 1 0 0 1 54 712 Tm (Run) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 102 712 Tm (Region) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 186 712 Tm (Operation) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 338 712 Tm (Latency) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 410 712 Tm (Recall) Tj ET
+BT /F2 8.5 Tf 1 0 0 1 482 712 Tm (Status) Tj ET
+0.6 w 0.7 0.7 0.7 RG 54 704 m 558 704 l S 0 0 0 RG
+BT /F1 8 Tf 1 0 0 1 54 695 Tm (#084) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 695 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 695 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 695 Tm (9.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 695 Tm (98.9%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 695 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 682 Tm (#085) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 682 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 682 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 682 Tm (11.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 682 Tm (91.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 682 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 669 Tm (#086) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 669 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 669 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 669 Tm (12.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 669 Tm (91.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 669 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 656 Tm (#087) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 656 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 656 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 656 Tm (13.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 656 Tm (92.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 656 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 643 Tm (#088) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 643 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 643 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 643 Tm (15.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 643 Tm (92.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 643 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 630 Tm (#089) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 630 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 630 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 630 Tm (16.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 630 Tm (93.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 630 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 617 Tm (#090) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 617 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 617 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 617 Tm (18.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 617 Tm (94.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 617 Tm (Flagged) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 604 Tm (#091) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 604 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 604 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 604 Tm (19.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 604 Tm (94.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 604 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 591 Tm (#092) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 591 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 591 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 591 Tm (4.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 591 Tm (95.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 591 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 578 Tm (#093) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 578 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 578 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 578 Tm (6.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 578 Tm (95.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 578 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 565 Tm (#094) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 565 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 565 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 565 Tm (7.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 565 Tm (96.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 565 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 552 Tm (#095) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 552 Tm (cerebellum) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 552 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 552 Tm (9.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 552 Tm (97.0%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 552 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 539 Tm (#096) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 539 Tm (limbic) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 539 Tm (FTS5 Prefix Lookup) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 539 Tm (10.5ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 539 Tm (97.6%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 539 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 526 Tm (#097) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 526 Tm (prefrontal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 526 Tm (3-Hop Graph Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 526 Tm (11.9ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 526 Tm (98.2%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 526 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 513 Tm (#098) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 513 Tm (parietal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 513 Tm (CSR Neural Recall) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 513 Tm (13.3ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 513 Tm (98.8%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 513 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 500 Tm (#099) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 500 Tm (temporal) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 500 Tm (Causal Timeline Walk) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 500 Tm (14.7ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 500 Tm (99.4%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 500 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 487 Tm (#100) Tj ET
+BT /F1 8 Tf 1 0 0 1 102 487 Tm (occipital) Tj ET
+BT /F1 8 Tf 1 0 0 1 186 487 Tm (Hybrid Semantic Matc) Tj ET
+BT /F1 8 Tf 1 0 0 1 338 487 Tm (16.1ms) Tj ET
+BT /F1 8 Tf 1 0 0 1 410 487 Tm (91.5%) Tj ET
+BT /F1 8 Tf 1 0 0 1 482 487 Tm (Verified) Tj ET
+BT /F1 8 Tf 1 0 0 1 54 34 Tm (DOT MIND Local Vault PDF Artifact  |  Page 3 of 3) Tj ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000133 00000 n 
+0000000203 00000 n 
+0000000278 00000 n 
+0000000414 00000 n 
+0000012512 00000 n 
+0000012648 00000 n 
+0000027390 00000 n 
+0000027527 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+33068
+%%EOF

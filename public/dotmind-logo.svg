@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="DOT MIND Neural Brain Logo">
+  <defs>
+    <radialGradient id="dm-glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22" />
+      <stop offset="65%" stop-color="#0EA5E9" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#050505" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle dark emblem backdrop -->
+  <rect width="64" height="64" rx="12" fill="#050505" />
+  <circle cx="32" cy="30" r="26" fill="url(#dm-glow)" />
+
+  <!-- Outer cortical silhouette relations -->
+  <g stroke="#94A3B8" stroke-width="1.15" stroke-opacity="0.62" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 31 L14 21 L22 14 L33 12 L44 15 L51 23 L52 33 L47 40 L39 42 L32 39 L22 40 L14 37 Z" />
+    <!-- Cerebellum outline -->
+    <path d="M39 42 L45 45 L42 50 L35 49 L32 45 L32 39" />
+    <!-- Brainstem fiber -->
+    <path d="M32 45 L30 53 L34 53 L35 49" />
+  </g>
+
+  <!-- Internal synaptic relationship web -->
+  <g stroke="#E2E8F0" stroke-width="0.95" stroke-opacity="0.48" stroke-linecap="round">
+    <!-- Prefrontal links -->
+    <line x1="12" y1="31" x2="21" y2="27" />
+    <line x1="14" y1="21" x2="21" y2="27" />
+    <line x1="22" y1="14" x2="21" y2="27" />
+    <line x1="14" y1="37" x2="21" y2="27" />
+    <line x1="21" y1="27" x2="22" y2="40" />
+    <!-- Central association & parietal links -->
+    <line x1="22" y1="14" x2="31" y2="22" />
+    <line x1="33" y1="12" x2="31" y2="22" />
+    <line x1="44" y1="15" x2="31" y2="22" />
+    <line x1="21" y1="27" x2="31" y2="22" />
+    <line x1="31" y1="22" x2="30" y2="32" />
+    <line x1="21" y1="27" x2="30" y2="32" />
+    <line x1="22" y1="40" x2="30" y2="32" />
+    <line x1="30" y1="32" x2="32" y2="39" />
+    <!-- Posterior occipital links -->
+    <line x1="44" y1="15" x2="42" y2="26" />
+    <line x1="51" y1="23" x2="42" y2="26" />
+    <line x1="52" y1="33" x2="42" y2="26" />
+    <line x1="31" y1="22" x2="42" y2="26" />
+    <line x1="30" y1="32" x2="42" y2="26" />
+    <line x1="42" y1="26" x2="47" y2="40" />
+    <line x1="42" y1="26" x2="39" y2="42" />
+    <line x1="30" y1="32" x2="39" y2="42" />
+    <!-- Cerebellum internal cross-link -->
+    <line x1="35" y1="49" x2="45" y2="45" />
+    <line x1="39" y1="42" x2="42" y2="50" />
+  </g>
+
+  <!-- Highlighted primary neural pathway -->
+  <g stroke="#38BDF8" stroke-width="1.35" stroke-opacity="0.88" stroke-linecap="round">
+    <line x1="14" y1="21" x2="21" y2="27" />
+    <line x1="21" y1="27" x2="31" y2="22" />
+    <line x1="31" y1="22" x2="42" y2="26" />
+    <line x1="31" y1="22" x2="30" y2="32" />
+  </g>
+
+  <!-- Outer cortical nodes -->
+  <circle cx="12" cy="31" r="2.0" fill="#38BDF8" />
+  <circle cx="14" cy="21" r="2.2" fill="#38BDF8" />
+  <circle cx="14" cy="37" r="1.8" fill="#F59E0B" />
+  <circle cx="22" cy="14" r="2.0" fill="#10B981" />
+  <circle cx="33" cy="12" r="2.1" fill="#10B981" />
+  <circle cx="44" cy="15" r="2.0" fill="#A78BFA" />
+  <circle cx="51" cy="23" r="1.9" fill="#A78BFA" />
+  <circle cx="52" cy="33" r="2.0" fill="#A78BFA" />
+  <circle cx="47" cy="40" r="1.7" fill="#A78BFA" />
+  <circle cx="22" cy="40" r="1.9" fill="#F59E0B" />
+  <circle cx="32" cy="39" r="1.8" fill="#EC4899" />
+  <circle cx="39" cy="42" r="1.8" fill="#F43F5E" />
+
+  <!-- Cerebellum & brainstem nodes -->
+  <circle cx="45" cy="45" r="1.6" fill="#F43F5E" />
+  <circle cx="42" cy="50" r="1.6" fill="#F43F5E" />
+  <circle cx="35" cy="49" r="1.6" fill="#F43F5E" />
+  <circle cx="32" cy="45" r="1.5" fill="#EC4899" />
+  <circle cx="30" cy="53" r="1.35" fill="#94A3B8" />
+  <circle cx="34" cy="53" r="1.35" fill="#94A3B8" />
+
+  <!-- High-degree inner hub nodes -->
+  <circle cx="21" cy="27" r="2.7" fill="#FFFFFF" />
+  <circle cx="31" cy="22" r="2.9" fill="#F5C451" />
+  <circle cx="42" cy="26" r="2.4" fill="#FFFFFF" />
+  <circle cx="30" cy="32" r="2.3" fill="#38BDF8" />
+</svg>

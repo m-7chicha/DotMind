@@ -1,0 +1,321 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #050505;
+    color: #F5F5F5;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Precision thin scrollbars for monochrome scientific instrument aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2A2A;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+/* DOT MIND Visual WYSIWYG Document Canvas (ProseMirror / Tiptap) */
+.dotmind-prosemirror {
+  outline: none;
+  color: #E8E8E8;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.7;
+  caret-color: #FFFFFF;
+}
+
+.dotmind-prosemirror p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  float: left;
+  color: #525252;
+  pointer-events: none;
+  height: 0;
+}
+
+.dotmind-prosemirror h1 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #FFFFFF;
+  margin-top: 1.4rem;
+  margin-bottom: 0.65rem;
+  letter-spacing: -0.015em;
+}
+
+.dotmind-prosemirror h1:first-child,
+.dotmind-prosemirror h2:first-child,
+.dotmind-prosemirror h3:first-child {
+  margin-top: 0.25rem;
+}
+
+.dotmind-prosemirror h2 {
+  font-family: var(--font-display);
+  font-size: 1.32rem;
+  font-weight: 600;
+  line-height: 1.32;
+  color: #F5F5F5;
+  margin-top: 1.35rem;
+  margin-bottom: 0.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #222222;
+}
+
+.dotmind-prosemirror h3 {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #E5E5E5;
+  margin-top: 1.1rem;
+  margin-bottom: 0.4rem;
+}
+
+.dotmind-prosemirror p {
+  margin-top: 0.35rem;
+  margin-bottom: 0.65rem;
+}
+
+.dotmind-prosemirror ul:not([data-type='taskList']) {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin: 0.5rem 0 0.8rem;
+}
+
+.dotmind-prosemirror ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin: 0.5rem 0 0.8rem;
+}
+
+.dotmind-prosemirror li {
+  margin: 0.22rem 0;
+}
+
+.dotmind-prosemirror li > p {
+  margin: 0;
+}
+
+/* Interactive Checklists */
+.dotmind-prosemirror ul[data-type='taskList'] {
+  list-style: none;
+  padding-left: 0.15rem;
+  margin: 0.6rem 0 0.9rem;
+}
+
+.dotmind-prosemirror ul[data-type='taskList'] li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin: 0.35rem 0;
+}
+
+.dotmind-prosemirror ul[data-type='taskList'] li > label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.22rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.dotmind-prosemirror ul[data-type='taskList'] li > label input[type='checkbox'] {
+  width: 15px;
+  height: 15px;
+  accent-color: #10B981;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.dotmind-prosemirror ul[data-type='taskList'] li > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.dotmind-prosemirror ul[data-type='taskList'] li[data-checked='true'] > div {
+  color: #7A7A7A;
+  text-decoration: line-through;
+}
+
+/* Blockquotes & Code */
+.dotmind-prosemirror blockquote {
+  border-left: 3px solid #38BDF8;
+  background: #111111;
+  padding: 0.55rem 0.9rem;
+  margin: 0.8rem 0;
+  color: #D4D4D4;
+}
+
+.dotmind-prosemirror blockquote p {
+  margin: 0.15rem 0;
+}
+
+.dotmind-prosemirror code {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  background: #1A1A1A;
+  color: #F5F5F5;
+  border: 1px solid #2A2A2A;
+  padding: 0.1rem 0.35rem;
+}
+
+.dotmind-prosemirror pre {
+  font-family: var(--font-mono);
+  font-size: 0.84rem;
+  line-height: 1.55;
+  background: #0D0D0D;
+  border: 1px solid #262626;
+  padding: 0.85rem 1rem;
+  margin: 0.85rem 0;
+  overflow-x: auto;
+  color: #E5E5E5;
+}
+
+.dotmind-prosemirror pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+.dotmind-prosemirror hr {
+  border: none;
+  border-top: 1px solid #2A2A2A;
+  margin: 1.25rem 0;
+}
+
+/* External Links & DotMind Internal References */
+.dotmind-prosemirror a {
+  color: #38BDF8;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.dotmind-prosemirror .dotmind-ref-link {
+  color: #38BDF8;
+  background: rgba(56, 189, 248, 0.1);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.55);
+  padding: 0.04rem 0.25rem;
+  cursor: pointer;
+}
+
+.dotmind-prosemirror .dotmind-ref-link:hover {
+  background: rgba(56, 189, 248, 0.2);
+}
+
+/* Images */
+.dotmind-prosemirror img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.9rem 0;
+  border: 1px solid #262626;
+  background: #050505;
+}
+
+.dotmind-prosemirror img.ProseMirror-selectednode {
+  outline: 2px solid #38BDF8;
+}
+
+/* Resizable Visual Tables */
+.dotmind-prosemirror .tableWrapper {
+  margin: 1rem 0;
+  overflow-x: auto;
+}
+
+.dotmind-prosemirror table {
+  border-collapse: collapse;
+  table-layout: fixed;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #2D2D2D;
+}
+
+.dotmind-prosemirror th,
+.dotmind-prosemirror td {
+  min-width: 72px;
+  border: 1px solid #2A2A2A;
+  padding: 0.45rem 0.65rem;
+  vertical-align: top;
+  position: relative;
+  box-sizing: border-box;
+  font-size: 0.9rem;
+}
+
+.dotmind-prosemirror th {
+  background-color: #161616;
+  color: #FFFFFF;
+  font-weight: 600;
+  text-align: left;
+}
+
+.dotmind-prosemirror td {
+  background-color: #0C0C0C;
+  color: #E2E2E2;
+}
+
+.dotmind-prosemirror th p,
+.dotmind-prosemirror td p {
+  margin: 0;
+}
+
+.dotmind-prosemirror .selectedCell::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(56, 189, 248, 0.14);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.dotmind-prosemirror .column-resize-handle {
+  position: absolute;
+  right: -2px;
+  top: 0;
+  bottom: -2px;
+  width: 4px;
+  background-color: #38BDF8;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.dotmind-prosemirror.resize-cursor {
+  cursor: col-resize;
+}
+

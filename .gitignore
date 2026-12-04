@@ -1,0 +1,15 @@
+node_modules/
+/build/
+/dist/
+/release/
+/data/
+coverage/
+.DS_Store
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+.env*
+!.env.example
+public/assets/aistudio/Paste_December_03__2026_-_4_12PM_d2fe3129
