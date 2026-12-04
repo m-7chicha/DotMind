@@ -27,7 +27,7 @@ Latest run: `npm test` passed **25/25** tests (0 failures, 0 skips); `npm run li
 
 ## Release status and limitations
 
-- **GitHub Releases:** no release or installer assets have been published yet. Local outputs are not official downloads.
+- **GitHub Releases:** the prerelease [v0.1.0](https://github.com/m-7chicha/DotMind/releases/tag/v0.1.0) contains the AppImage, DEB, RPM, Pacman package, and Windows portable executable.
 - **AppImage:** built and launched successfully on Fedora with isolated temporary data. No package install/upgrade/uninstall flow applies to the portable image.
 - **DEB:** built and archive-inspected. Installation, upgrade, uninstall, and launch from a DEB installation were not tested.
 - **RPM:** built; header and payload digests passed and a dry-run transaction passed with `--nosignature --nodeps`. It is unsigned. Actual install, launch, upgrade, and uninstall were not tested.

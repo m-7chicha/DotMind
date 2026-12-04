@@ -16,16 +16,16 @@ No AI provider, API key, account, cloud service, or subscription is required.
 
 ## Downloads
 
-**GitHub Releases:** [View available downloads](https://github.com/m-7chicha/DotMind/releases). The files built in this environment are local and are not public downloads yet.
+**Downloads:** [DOT MIND 0.1.0 Preview](https://github.com/m-7chicha/DotMind/releases/tag/v0.1.0). This is a prerelease; see the verification notes below before using a package.
 
 | Platform/package | Current status |
 | --- | --- |
-| Linux AppImage (x86_64) | Built locally and launched successfully on Fedora against a temporary data directory; not published yet. |
-| Linux DEB | Built locally; archive metadata and payload were inspected. Package installation and upgrade/uninstall were not tested. |
-| Linux RPM | Built locally; payload/header digests and a dry-run transaction passed. It is unsigned; install/launch/uninstall were not tested. |
-| Linux Pacman package | Built locally; archive and package metadata were inspected. Installation with Pacman was not tested. |
-| Windows portable `.exe` | Built locally and identified as a Windows PE executable, but not run. It is not an NSIS installer. |
-| Windows NSIS installer | Not built: the Linux build stopped because Wine is unavailable. No Windows-native build or test has been done. |
+| Linux AppImage (x86_64) | Published; launched successfully on Fedora against a temporary data directory. |
+| Linux DEB | Published; archive metadata and payload were inspected. Package installation and upgrade/uninstall were not tested. |
+| Linux RPM | Published; payload/header digests and a dry-run transaction passed. It is unsigned; install/launch/uninstall were not tested. |
+| Linux Pacman package | Published; archive and package metadata were inspected. Installation with Pacman was not tested. |
+| Windows portable `.exe` | Published; identified as a Windows PE executable, but not run. It is not an NSIS installer. |
+| Windows NSIS installer | Not available. The Wine installation did not complete on Fedora, and no Windows-native build or test has been done. |
 
 Only files attached to a GitHub release are public downloads. Other old or local files in a `release/` folder are not official downloads.
 
