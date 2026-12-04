@@ -130,7 +130,7 @@ The latest recorded run passed **25/25 tests**, with lint and build passing. Cov
 
 ## License
 
-The package currently declares `UNLICENSED` and the repository has no license file. Public visibility does not grant permission to reuse or redistribute the code.
+the repository has no license file. Public visibility does not grant permission to reuse or redistribute the code.
 
 ## More documentation
 
