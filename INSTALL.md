@@ -36,17 +36,20 @@ The desktop command builds the renderer and packaged server bundle before starti
 ## Linux package build commands
 
 ```bash
-npm run desktop:linux-appimage
-npm run desktop:linux-deb
-npm run desktop:linux-rpm
-npm run desktop:linux-pacman
+npm run desktop:linux
 ```
 
-Package results depend on release metadata and host tooling. See [TESTING.md](./TESTING.md) for the latest verified build and runtime status. Building an artifact does not mean it has been tested through installation, upgrade, and uninstall.
+For all current Linux targets on Fedora, install the small additional tools required by DEB and Pacman packaging:
+
+```bash
+sudo dnf install libxcrypt-compat bsdtar
+```
+
+See [TESTING.md](./TESTING.md) for build and runtime status. Building an artifact does not mean it has been tested through installation, upgrade, and uninstall.
 
 ## Windows
 
-The Windows packaging target is `npm run desktop:win`. A cross-build attempt from Linux is not Windows verification. Do not treat Windows as supported until an installer has been built and installed, launched, upgraded, and uninstalled on Windows.
+The Windows packaging target is `npm run desktop:win`. Building NSIS from Linux requires Wine; the current Fedora environment does not have it. A portable `.exe` can be built with `npm run build && npx electron-builder --win portable --config electron-builder.yml`, but a Linux cross-build is not Windows verification. Do not treat Windows as supported until an installer has been built and installed, launched, upgraded, and uninstalled on Windows.
 
 ## Local data paths
 

@@ -16,17 +16,18 @@ No AI provider, API key, account, cloud service, or subscription is required.
 
 ## Downloads
 
-**There are currently no application installers published on GitHub.** When downloads are approved and available, they will be listed on the [DOT MIND Releases page](https://github.com/m-7chicha/DotMind/releases).
+**GitHub Releases:** [View available downloads](https://github.com/m-7chicha/DotMind/releases). The files built in this environment are local and are not public downloads yet.
 
 | Platform/package | Current status |
 | --- | --- |
-| Linux AppImage (x86_64) | Built and launched successfully on Fedora, but **not uploaded as a GitHub release**. |
-| Linux DEB | Not available. The current build is blocked by missing project homepage metadata. |
-| Linux RPM | Not available. The current build is blocked by missing project homepage metadata. |
-| Linux Pacman package | Not available. The current build is blocked by missing project homepage metadata. |
-| Windows NSIS installer | No verified or published installer. A Linux cross-build was blocked because Wine is unavailable; Windows installation and launch have not been tested on Windows. |
+| Linux AppImage (x86_64) | Built locally and launched successfully on Fedora against a temporary data directory; not published yet. |
+| Linux DEB | Built locally; archive metadata and payload were inspected. Package installation and upgrade/uninstall were not tested. |
+| Linux RPM | Built locally; payload/header digests and a dry-run transaction passed. It is unsigned; install/launch/uninstall were not tested. |
+| Linux Pacman package | Built locally; archive and package metadata were inspected. Installation with Pacman was not tested. |
+| Windows portable `.exe` | Built locally and identified as a Windows PE executable, but not run. It is not an NSIS installer. |
+| Windows NSIS installer | Not built: the Linux build stopped because Wine is unavailable. No Windows-native build or test has been done. |
 
-The project version in `package.json` is not a published release. Old or local files in a `release/` folder are not official downloads.
+Only files attached to a GitHub release are public downloads. Other old or local files in a `release/` folder are not official downloads.
 
 ## Run from source
 
@@ -63,13 +64,25 @@ This builds the renderer and local server bundle, then starts Electron.
 Run these commands from the project directory:
 
 ```bash
-npm run desktop:linux-appimage
-npm run desktop:linux-deb
-npm run desktop:linux-rpm
-npm run desktop:linux-pacman
+npm run desktop:linux
 ```
 
-The AppImage build has been verified on Fedora. DEB, RPM, and Pacman builds currently fail because release metadata requires a project homepage that is not configured.
+On Fedora, DEB packaging needs the `libxcrypt-compat` package and Pacman packaging needs `bsdtar`:
+
+```bash
+sudo dnf install libxcrypt-compat bsdtar
+```
+
+The current build produced these local files:
+
+```text
+release/DOT MIND-0.1.0.AppImage
+release/dot-mind_0.1.0_amd64.deb
+release/dot-mind-0.1.0.x86_64.rpm
+release/dot-mind-0.1.0.pacman
+```
+
+The AppImage has been launched successfully. The other Linux packages were built and their archives inspected, but their package-manager installation flows have not been verified.
 
 The Windows packaging target is:
 
@@ -77,9 +90,16 @@ The Windows packaging target is:
 npm run desktop:win
 ```
 
-This command has **not** been verified on Windows. A successful build alone would not establish Windows support; installation, launch, upgrade, and uninstall still need testing on Windows.
+On Fedora, this command currently fails during NSIS packaging because Wine is missing. A Windows portable executable was built separately with:
 
-Building a package locally does not publish it. No package is automatically uploaded to GitHub Releases.
+```bash
+npm run build
+npx electron-builder --win portable --config electron-builder.yml
+```
+
+It appears in `release/` but has not been run. Windows-native installation, launch, upgrade, and uninstall remain untested.
+
+Building a package locally does not publish it. Package uploads are performed separately as GitHub Releases.
 
 ## Data, privacy, and recovery
 

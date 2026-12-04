@@ -43,5 +43,5 @@ linux:
     - target: pacman
       arch:
         - x64
-  maintainer: DOT MIND Maintainers
-  synopsis: Local-first knowledge management and 3D neural memory OS
+  maintainer: m-7chicha
+  synopsis: Local-first Markdown knowledge workspace
